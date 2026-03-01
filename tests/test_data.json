@@ -1,0 +1,16 @@
+{
+    "baseUrl": "http://localhost:3001",
+    "auth": {
+        "sudoPassword": "your_secure_password",
+        "invalidPassword": "wrongpassword123"
+    },
+    "jobStart": {
+        "modules": [
+            "demo"
+        ],
+        "voice": "en-US-Standard-A",
+        "env": "TEST",
+        "file": "test.txt",
+        "cefrLevel": "B1"
+    }
+}
